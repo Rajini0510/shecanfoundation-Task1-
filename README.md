@@ -103,7 +103,6 @@ open index.html
 - `alt` text on all images
 - `rel="noopener noreferrer"` on all external links
 
----
 
 ## 📄 License
 
